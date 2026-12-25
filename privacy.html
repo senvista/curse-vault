@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Curse Vault Privacy Policy</title>
-<meta name="description" content="Privacy policy for the Curse Vault game: we collect no data, no ads, one optional in-app purchase handled by Apple or Google, Google Play Games achievements and leaderboards on Android, saves stay on your device.">
+<meta name="description" content="Privacy policy for the Curse Vault game: no ads, no accounts, an optional leaderboard with made-up names, one optional in-app purchase handled by Apple or Google, Google Play Games achievements and leaderboards on Android, saves stay on your device.">
 <style>
   :root {
     color-scheme: light dark;
@@ -57,29 +57,37 @@
 <body>
 <main>
   <h1>Curse Vault Privacy Policy</h1>
-  <p class="date">Effective date: December 14, 2026</p>
+  <p class="date">Effective date: December 25, 2026</p>
 
   <p>This policy explains how <strong>Curse Vault</strong> (the "Game"), a game by
   <strong>SENVISTA LLC</strong> ("we", "us"), handles your information on iOS, Android and Windows PC (Steam).</p>
 
   <div class="summary">
     <h2 style="margin-top:0">The short version</h2>
-    <p>We do not collect, sell or share any personal data, and we have no servers that receive data from the Game. It has no ads, no accounts of its own, and no analytics or crash-reporting tools of our own (on Android, Google's Play Games library collects its own; see below). On iPhone, iPad and Android, one
+    <p>The Game does not ask who you are, and we do not sell your data or use it for advertising. If you choose to join the shared leaderboard, the Game sends your four best scores to our server under a made-up name, and other players can see them (see <a href="#leaderboard">The shared leaderboard (optional)</a> below); if you do not join, we keep nothing about you or your play. The Game has no ads, no accounts of its own, and no analytics or crash-reporting tools of our own (on Android, Google's Play Games library collects its own; see below). On iPhone, iPad and Android, one
     optional in-app purchase unlocks Depth 3 and everything beyond it; the Apple App Store or Google Play handles it. On
     Android, from version 1.0.3, the Game also uses Google Play Games for achievements and leaderboards: if you have a
     Play Games profile, the Game sends your achievements, achievement progress and four scores to Google Play Games on your device, and
     Google keeps them in your Play Games profile (see <a href="#play-games">Google Play Games (Android)</a> below).
-    Apart from that and asking your device's app store about the purchase, the Game itself never connects to the
-    internet. Its one link, the Privacy Policy button in Settings, opens this page in your web browser, outside the
-    Game. Your progress is saved only on your own device (and, on Steam with Steam Cloud on, in your own Steam Cloud
+    Apart from the leaderboard, Google Play Games and asking your device's app store about the purchase, the Game itself does not connect to the internet; on Android, Google's billing and Play Games libraries can also send their own technical diagnostics to Google. The Game's only links, the Privacy Policy button and (in newer versions) the Support button in Settings, open web pages in your browser, outside the Game. Your progress is saved only on your own device (and, on Steam with Steam Cloud on, in your own Steam Cloud
     storage).</p>
   </div>
 
   <h2>Information we collect</h2>
-  <p><strong>None.</strong> The Game does not ask for your name, email address, phone number, location, contacts,
+  <p><strong>Nothing, unless you join the shared leaderboard.</strong> The Game does not ask for your name, email address, phone number, location, contacts,
   photos, device identifiers or any other personal information, and it does not collect usage data, diagnostics or
-  advertising identifiers for us. We have no servers that receive data from the Game. On Android, Google Play Games
-  receives the game progress described below; Google handles it, and the Game does not send it to us.</p>
+  advertising identifiers for us. If you join the shared leaderboard, we receive what is described in the next section. On Android, Google Play Games receives the game progress described below; Google handles it, and the Game does not send it to us.</p>
+
+  <h2 id="leaderboard">The shared leaderboard (optional)</h2>
+  <p>Versions of the Game that have a Leaderboard screen can show one leaderboard shared by all players on iPhone, iPad, Android and Windows PC. It is separate from Google Play Games, it is optional, and you can play the whole Game without it.</p>
+  <ul>
+    <li><strong>Sharing is off until you tap JOIN.</strong> The Leaderboard screen (the trophy in the Black Market) shows the best scores of all players. Looking at it asks our server for a list and sends nothing about you. Nothing else is sent unless you tap JOIN.</li>
+    <li><strong>What the Game sends when you join.</strong> A random key made on your device (it is not based on your device, account or identity), and your four best scores: your biggest run haul, your richest single dig, the number of vaults you have conquered and your lifetime Principal. While you stay a member, the Game sends these scores again when it starts and when one of them goes up.</li>
+    <li><strong>What we keep.</strong> A fingerprint (hash) of that key, a made-up name that our server gives you (for example, GILDED MOTH 4821), your four scores, the day you were last seen, and whether we have hidden an entry for cheating. You cannot type a name, and you can ask for another made-up one with NEW NAME. We do not ask for or keep your real name, email address, location or device identifiers, and we do not connect your entry to your Google Play Games profile or your purchases.</li>
+    <li><strong>Who can see it.</strong> Your made-up name, scores and rank are public: every player can see them. We do not sell them or use them for advertising.</li>
+    <li><strong>Who runs the server.</strong> Cloudflare, Inc. hosts our server and its database. As with any internet connection, your IP address reaches Cloudflare when the Game talks to the server. Our server uses it for a moment to limit how many requests one connection can make, and does not store it; Cloudflare handles it for us, and for its own security purposes, under its own <a href="https://www.cloudflare.com/privacypolicy/">privacy policy</a>. The connection is encrypted (HTTPS).</li>
+    <li><strong>How long we keep it, and how to delete it.</strong> LEAVE, on the same screen, deletes your entry from our server. If you do not play for two years, the entry is deleted automatically. Deleting the Game does not delete the entry: tap LEAVE first and wait until the screen shows JOIN again. If there is no connection, the Game tries again each time it runs, so do not delete it before then. If you already have, email us the made-up name and we will delete the entry. Copies in the database's short-term backups are gone within 30 days.</li>
+  </ul>
 
   <h2>Information stored on your device</h2>
   <p>To keep your progress, the Game saves one small file in its own private storage on your device:</p>
@@ -93,10 +101,11 @@
     <li><strong>Your unlock:</strong> whether Depth 3 and everything beyond it are unlocked on this device and why
     (bought in the Game, or bought the Game before it became free to install), and the version of the Game that first
     created your save.</li>
+    <li><strong>Your leaderboard entry:</strong> the random key and made-up name of the shared leaderboard, if you have joined it.</li>
     <li>Temporary and backup copies of that file, which protect your save if the Game is closed while saving or the
     file is damaged. If the file is ever damaged, a copy of the damaged file is also kept next to it.</li>
   </ul>
-  <p>These files contain game data only. They never leave your device through the Game, and we cannot access them.
+  <p>These files contain game data only. The Game never sends these files anywhere, and we cannot access them.
   On a phone or tablet, deleting the Game, or clearing its app data, deletes them. On a Windows PC they are in the Curse Vault folder of your user profile's application data (%APPDATA%\Curse Vault); uninstalling the Game may leave them there, and you can delete that folder yourself.</p>
   <p><strong>Device backups.</strong> On iPhone and iPad, iOS and iPadOS may include the Game's data in your own iCloud or
   computer backups, depending on your device settings. On Android, the Game opts out of Android backup, so its save
@@ -108,11 +117,11 @@
   <p>From version 1.0.3, the Android version includes Google's Play Games Services library for achievements and
   leaderboards. The iPhone, iPad and Windows PC versions do not use it.</p>
   <ul>
-    <li><strong>Sign-in.</strong> When the Game starts, it asks Google Play Games on your device whether you are signed in. If you have a Play Games profile, Google usually signs you in automatically, sometimes after showing its own screen to choose a profile. The Game does not ask you to create a profile when it starts; you can also sign in yourself from the Play Games panel (the trophy in the Black Market). Those screens, and your Play Games profile, are Google's, not ours. You can play the whole Game without a Play
+    <li><strong>Sign-in.</strong> When the Game starts, it asks Google Play Games on your device whether you are signed in. If you have a Play Games profile, Google usually signs you in automatically, sometimes after showing its own screen to choose a profile. The Game does not ask you to create a profile when it starts; you can also sign in yourself from the Play Games panel (the trophy in the Black Market; in versions with the Leaderboard screen, the PLAY GAMES button on that screen). Those screens, and your Play Games profile, are Google's, not ours. You can play the whole Game without a Play
     Games profile.</li>
     <li><strong>What the Game sends.</strong> When you sign in, and while you stay signed in, the Game tells Google Play Games which achievements you have earned (including ones from play before you signed in, worked out from your save), your progress toward achievements that take several steps, and four scores: your biggest
     run haul, your richest single dig, the number of vaults you have conquered and your lifetime Principal. This
-    happens through Google Play services on your device; the Game still has no internet permission of its own.</li>
+    happens through Google Play services on your device, not through our server.</li>
     <li><strong>What Google does with it.</strong> Google stores this in your Play Games profile and shows it to you.
     Leaderboard scores may be shown to other players, depending on your Play Games profile's visibility settings.
     Google's library also collects your Play Games identity (player ID, gamer name and avatar) and technical analytics and
@@ -154,18 +163,17 @@
     <li>On Android from version 1.0.3, Google's Play Games Services library, for achievements and leaderboards (see
     <a href="#play-games">Google Play Games (Android)</a> above).</li>
   </ul>
-  <p>Any data these libraries handle is handled by Apple or Google under their own privacy policies, not sent to
-  us.</p>
+  <p>Any data these libraries handle is handled by Apple or Google under their own privacy policies, not sent to us. On Android that can include technical diagnostics that they send to Google themselves. Cloudflare hosts the server of the shared leaderboard for us.</p>
 
   <h2>Device permissions</h2>
   <p>The Game needs no internet access to play. On Android it includes Google Play's billing permission so it can ask
-  Google Play about the unlock, and Google's billing library adds a permission to see whether the device has a network connection (Google Play Games adds none); the Game does not have Android's internet permission. Buying or restoring the unlock uses your device's
-  app store, and Google Play Games uses Google Play services; both need a connection. The Game does not request
+  Google Play about the unlock, and Google's billing library adds a permission to see whether the device has a network connection (Google Play Games adds none). Versions with the Leaderboard screen also have Android's internet permission, which the Game itself uses only for the shared leaderboard; Google's billing and Play Games libraries can also use it to send their own technical diagnostics to Google. Buying or restoring the unlock uses your device's
+  app store, and Google Play Games uses Google Play services; these and the shared leaderboard need a connection. The Game does not request
   access to your camera, microphone, location, contacts, photos or other personal data on your device.</p>
   <p><strong>The Privacy Policy button.</strong> Settings has a Privacy Policy button. Tapping or clicking it asks your device to open this page in your web browser, outside the Game; the Game itself sends and receives nothing. The page is
   hosted on GitHub Pages, so your browser's visit is handled by GitHub under its own privacy statement (like any
-  website, it may log technical details such as your IP address). We do not receive any information from that
-  visit.</p>
+  website, it may log technical details such as your IP address). We do not receive any information from that visit.</p>
+  <p><strong>The Support button.</strong> In newer versions, Settings also has a Support button. It opens our <a href="https://senvista.ai/games/?game=curse-vault">help page</a> in your web browser, outside the Game, in the same way; the Game adds nothing about you or your play. The form there asks for your email address and a message (your device and game version are optional). A form service, Web3Forms, delivers it to our inbox, and we use it only to answer you; see the website's <a href="https://senvista.ai/privacy/">privacy policy</a>.</p>
 
   <h2>Crash reports from Apple and Google</h2>
   <p>The Game has no crash reporting of its own. If you have chosen in your device settings to share diagnostics with
@@ -174,14 +182,12 @@
   sharing off in your device settings.</p>
 
   <h2>Children</h2>
-  <p>We do not collect personal information from anyone, including children under 13 (or the equivalent minimum age
-  in your country). On Android, Google Play Games is available only to accounts that Google allows to use it, under
+  <p>The Game does not ask anyone for personal information, including children under 13 (or the equivalent minimum age in your country). Our help page asks for an email address so that we can answer; if a child needs help, a parent or guardian should write to us. The shared leaderboard is optional, players cannot type names or messages there, and it shows only made-up names and scores. On Android, Google Play Games is available only to accounts that Google allows to use it, under
   Google's own rules for children's accounts. Purchases follow your device's parental controls, such as Apple's Ask
   to Buy and Google Play's purchase approval.</p>
 
   <h2>Your rights</h2>
-  <p>Because we do not collect or hold personal data about you, we have nothing to access, correct, export or delete
-  on our side. All of your game data is on your device, under your control, and you can remove it at any time by
+  <p>If you have not joined the shared leaderboard, we hold nothing about you from the Game (only messages you have sent us, if any). If you have joined, you can see your entry on the Leaderboard screen, change its made-up name with NEW NAME and delete it with LEAVE, or email us its made-up name to see or delete it. The rest of your game data is on your device, under your control, and you can remove it at any time by
   deleting the Game or clearing its app data. On a PC, delete its save folder; if Steam Cloud is on, first turn Steam Cloud off for the Game (or remove its cloud files in Steam), or Steam will put the save back.
   On Android, achievements and scores sent to Google Play Games are kept by Google in your Play Games profile; you can delete them in the Google Play Games app or your Google Account settings (if you then play again while signed in, the Game sends them from your save again).
   Deleting the Game removes the unlocked flag from your device; an in-app purchase itself stays with your Apple
@@ -196,7 +202,7 @@
   <p>Questions about this policy: <strong>SENVISTA LLC</strong>,
   <strong><a href="mailto:app@senvista.ai">app@senvista.ai</a></strong>.</p>
 
-  <footer>Curse Vault Privacy Policy, effective December 14, 2026.</footer>
+  <footer>Curse Vault Privacy Policy, effective December 25, 2026.</footer>
 </main>
 </body>
 </html>
